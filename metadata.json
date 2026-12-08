@@ -1,0 +1,8 @@
+{
+  "name": "AQUASENSE Digital Twin",
+  "description": "AI-Assisted Smart Water Leak Detection and Sensor Health Monitoring System — Interactive 3D Digital Twin & Engineering Simulation Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

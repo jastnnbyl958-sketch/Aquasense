@@ -1,0 +1,73 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --aqua-bg-primary: #07111f;
+    --aqua-bg-secondary: #0a1626;
+    --aqua-panel: #0e1e32;
+    --aqua-surface: #081322;
+    --aqua-cyan: #43d9ee;
+    --aqua-blue: #4c8dff;
+    --aqua-green: #43d6a0;
+    --aqua-amber: #ffbd59;
+    --aqua-red: #ff6377;
+    --aqua-text-primary: #edf7ff;
+    --aqua-text-secondary: #91a8bf;
+    --aqua-border: #203a54;
+    --aqua-chassis-from: #2b435f;
+    --aqua-chassis-via: #142336;
+    --aqua-chassis-to: #1e334b;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: var(--aqua-bg-primary);
+    color: var(--aqua-text-primary);
+    font-family: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: "Manrope", "IBM Plex Sans", system-ui, sans-serif;
+  }
+
+  .font-mono,
+  .tabular-nums {
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom sleek engineering scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--aqua-bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--aqua-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--aqua-cyan);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

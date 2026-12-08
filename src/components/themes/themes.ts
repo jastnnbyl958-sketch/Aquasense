@@ -1,0 +1,267 @@
+import type { ThemeId } from '../../simulation/types';
+
+export interface ThemeDefinition {
+  id: ThemeId;
+  name: string;
+  shortName: string;
+  isLight: boolean;
+  swatch: string;
+  accent: string;
+  css: Record<string, string>;
+  three: {
+    bgHex: number;
+    fogHex: number;
+    fogDensity: number;
+    gridBg: string;
+    gridMinor: string;
+    gridMajor: string;
+    keyHex: number;
+    keyIntensity: number;
+    hemiSkyHex: number;
+    hemiGroundHex: number;
+    hemiIntensity: number;
+    rimHex: number;
+    rimIntensity: number;
+    edgeHex: number;
+    plinthHex: number;
+    slabHex: number;
+    wallExtHex: number;
+    wallPartHex: number;
+  };
+}
+
+export const THEMES: Record<ThemeId, ThemeDefinition> = {
+  arctic: {
+    id: 'arctic',
+    name: 'Arctic Telemetry',
+    shortName: 'Arctic',
+    isLight: false,
+    swatch: '#07111F',
+    accent: '#43D9EE',
+    css: {
+      '--aqua-bg-primary': '#07111F',
+      '--aqua-bg-secondary': '#0A1626',
+      '--aqua-panel': '#0E1E32',
+      '--aqua-surface': '#081322',
+      '--aqua-cyan': '#43D9EE',
+      '--aqua-blue': '#4C8DFF',
+      '--aqua-green': '#43D6A0',
+      '--aqua-amber': '#FFBD59',
+      '--aqua-red': '#FF6377',
+      '--aqua-text-primary': '#EDF7FF',
+      '--aqua-text-secondary': '#91A8BF',
+      '--aqua-border': '#203A54',
+      '--aqua-chassis-from': '#2B435F',
+      '--aqua-chassis-via': '#142336',
+      '--aqua-chassis-to': '#1E334B',
+    },
+    three: {
+      bgHex: 0x07111f,
+      fogHex: 0x07111f,
+      fogDensity: 0.0115,
+      gridBg: '#071322',
+      gridMinor: 'rgba(67, 217, 238, 0.11)',
+      gridMajor: 'rgba(67, 217, 238, 0.25)',
+      keyHex: 0xfff3de,
+      keyIntensity: 2.35,
+      hemiSkyHex: 0x88d4ff,
+      hemiGroundHex: 0x0d1b2d,
+      hemiIntensity: 1.05,
+      rimHex: 0x43d9ee,
+      rimIntensity: 1.1,
+      edgeHex: 0x43d9ee,
+      plinthHex: 0x13263a,
+      slabHex: 0x1c354f,
+      wallExtHex: 0x284768,
+      wallPartHex: 0x33567a,
+    },
+  },
+  daylight: {
+    id: 'daylight',
+    name: 'Daylight Studio',
+    shortName: 'Daylight',
+    isLight: true,
+    swatch: '#E5EEF7',
+    accent: '#0284C7',
+    css: {
+      '--aqua-bg-primary': '#E5EEF7',
+      '--aqua-bg-secondary': '#FFFFFF',
+      '--aqua-panel': '#F4F8FC',
+      '--aqua-surface': '#E9F0F8',
+      '--aqua-cyan': '#0284C7',
+      '--aqua-blue': '#2563EB',
+      '--aqua-green': '#059669',
+      '--aqua-amber': '#D97706',
+      '--aqua-red': '#DC2626',
+      '--aqua-text-primary': '#0F172A',
+      '--aqua-text-secondary': '#475569',
+      '--aqua-border': '#CBD5E1',
+      '--aqua-chassis-from': '#CBD5E1',
+      '--aqua-chassis-via': '#94A3B8',
+      '--aqua-chassis-to': '#B8C4D4',
+    },
+    three: {
+      bgHex: 0xdbe7f3,
+      fogHex: 0xdbe7f3,
+      fogDensity: 0.0085,
+      gridBg: '#d4e2f0',
+      gridMinor: 'rgba(15, 23, 42, 0.08)',
+      gridMajor: 'rgba(2, 132, 199, 0.22)',
+      keyHex: 0xfff8eb,
+      keyIntensity: 2.75,
+      hemiSkyHex: 0xeef7ff,
+      hemiGroundHex: 0x94a3b8,
+      hemiIntensity: 1.35,
+      rimHex: 0x38bdf8,
+      rimIntensity: 0.8,
+      edgeHex: 0x0284c7,
+      plinthHex: 0x9fb2c7,
+      slabHex: 0xc8d6e5,
+      wallExtHex: 0xe2eaf2,
+      wallPartHex: 0xf1f5f9,
+    },
+  },
+  thermal: {
+    id: 'thermal',
+    name: 'Obsidian Thermal',
+    shortName: 'Thermal',
+    isLight: false,
+    swatch: '#120C14',
+    accent: '#FF9E44',
+    css: {
+      '--aqua-bg-primary': '#0F0A11',
+      '--aqua-bg-secondary': '#17101B',
+      '--aqua-panel': '#1F1625',
+      '--aqua-surface': '#130D17',
+      '--aqua-cyan': '#FF9E44',
+      '--aqua-blue': '#F97316',
+      '--aqua-green': '#34D399',
+      '--aqua-amber': '#FBBF24',
+      '--aqua-red': '#FB7185',
+      '--aqua-text-primary': '#FDF4FF',
+      '--aqua-text-secondary': '#B6A2C2',
+      '--aqua-border': '#382742',
+      '--aqua-chassis-from': '#43324D',
+      '--aqua-chassis-via': '#221728',
+      '--aqua-chassis-to': '#32243B',
+    },
+    three: {
+      bgHex: 0x0f0a11,
+      fogHex: 0x0f0a11,
+      fogDensity: 0.0115,
+      gridBg: '#120b15',
+      gridMinor: 'rgba(255, 158, 68, 0.1)',
+      gridMajor: 'rgba(255, 158, 68, 0.24)',
+      keyHex: 0xffe4c4,
+      keyIntensity: 2.45,
+      hemiSkyHex: 0xffcfa3,
+      hemiGroundHex: 0x1a1020,
+      hemiIntensity: 1.0,
+      rimHex: 0xff7b54,
+      rimIntensity: 1.15,
+      edgeHex: 0xff9e44,
+      plinthHex: 0x1f1724,
+      slabHex: 0x2a1f31,
+      wallExtHex: 0x3b2c44,
+      wallPartHex: 0x483754,
+    },
+  },
+  emerald: {
+    id: 'emerald',
+    name: 'Bio-Lab Emerald',
+    shortName: 'Emerald',
+    isLight: false,
+    swatch: '#061612',
+    accent: '#34D399',
+    css: {
+      '--aqua-bg-primary': '#061512',
+      '--aqua-bg-secondary': '#0A1E1A',
+      '--aqua-panel': '#0F2923',
+      '--aqua-surface': '#071915',
+      '--aqua-cyan': '#34D399',
+      '--aqua-blue': '#2DD4BF',
+      '--aqua-green': '#4ADE80',
+      '--aqua-amber': '#FBBF24',
+      '--aqua-red': '#FB7185',
+      '--aqua-text-primary': '#ECFDF5',
+      '--aqua-text-secondary': '#8DBAA9',
+      '--aqua-border': '#1D473C',
+      '--aqua-chassis-from': '#265347',
+      '--aqua-chassis-via': '#112923',
+      '--aqua-chassis-to': '#1A3C33',
+    },
+    three: {
+      bgHex: 0x061512,
+      fogHex: 0x061512,
+      fogDensity: 0.0115,
+      gridBg: '#071915',
+      gridMinor: 'rgba(52, 211, 153, 0.1)',
+      gridMajor: 'rgba(52, 211, 153, 0.24)',
+      keyHex: 0xf4fff9,
+      keyIntensity: 2.35,
+      hemiSkyHex: 0x99f6e4,
+      hemiGroundHex: 0x0a1e1a,
+      hemiIntensity: 1.08,
+      rimHex: 0x34d399,
+      rimIntensity: 1.12,
+      edgeHex: 0x34d399,
+      plinthHex: 0x112b24,
+      slabHex: 0x193c33,
+      wallExtHex: 0x224f43,
+      wallPartHex: 0x2b6254,
+    },
+  },
+  cobalt: {
+    id: 'cobalt',
+    name: 'Marine CAD',
+    shortName: 'Cobalt',
+    isLight: false,
+    swatch: '#071738',
+    accent: '#60A5FA',
+    css: {
+      '--aqua-bg-primary': '#061430',
+      '--aqua-bg-secondary': '#0A1D42',
+      '--aqua-panel': '#0F2757',
+      '--aqua-surface': '#071838',
+      '--aqua-cyan': '#60A5FA',
+      '--aqua-blue': '#38BDF8',
+      '--aqua-green': '#4ADE80',
+      '--aqua-amber': '#FACC15',
+      '--aqua-red': '#F87171',
+      '--aqua-text-primary': '#EFF6FF',
+      '--aqua-text-secondary': '#93B4E6',
+      '--aqua-border': '#1F4280',
+      '--aqua-chassis-from': '#2B5399',
+      '--aqua-chassis-via': '#12264D',
+      '--aqua-chassis-to': '#1E3C75',
+    },
+    three: {
+      bgHex: 0x061430,
+      fogHex: 0x061430,
+      fogDensity: 0.0115,
+      gridBg: '#071738',
+      gridMinor: 'rgba(96, 165, 250, 0.14)',
+      gridMajor: 'rgba(96, 165, 250, 0.3)',
+      keyHex: 0xeef5ff,
+      keyIntensity: 2.4,
+      hemiSkyHex: 0x93c5fd,
+      hemiGroundHex: 0x0a1d42,
+      hemiIntensity: 1.1,
+      rimHex: 0x60a5fa,
+      rimIntensity: 1.15,
+      edgeHex: 0x60a5fa,
+      plinthHex: 0x112957,
+      slabHex: 0x193975,
+      wallExtHex: 0x234a91,
+      wallPartHex: 0x2c59ad,
+    },
+  },
+};
+
+export const THEME_LIST: ThemeDefinition[] = [
+  THEMES.arctic,
+  THEMES.daylight,
+  THEMES.thermal,
+  THEMES.emerald,
+  THEMES.cobalt,
+];
